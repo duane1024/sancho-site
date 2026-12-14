@@ -4,11 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Playbooks | Sancho AI</title>
-    <meta name="description" content="Practical playbooks for secure GitHub workflows, reliable reminders, and automation fallbacks." />
+    <meta name="description" content="Practical playbooks for secure GitHub workflows, reliable reminders, multi-agent hand-offs, and automation fallbacks." />
     <meta name="theme-color" content="#0c111b" />
     <link rel="canonical" href="https://asksancho.ai/playbooks.html" />
     <meta property="og:title" content="Playbooks | Sancho AI" />
-    <meta property="og:description" content="Practical playbooks for secure GitHub workflows, reliable reminders, and automation fallbacks." />
+    <meta property="og:description" content="Practical playbooks for secure GitHub workflows, reliable reminders, multi-agent hand-offs, and automation fallbacks." />
     <meta property="og:type" content="article" />
     <meta property="og:url" content="https://asksancho.ai/playbooks.html" />
     <meta property="og:image" content="https://asksancho.ai/og-image.png" />
@@ -17,7 +17,7 @@
     <meta property="og:image:alt" content="Sancho AI social preview artwork, a gold donkey emblem on a deep blue systems-themed background." />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Playbooks | Sancho AI" />
-    <meta name="twitter:description" content="Practical playbooks for secure GitHub workflows, reliable reminders, and automation fallbacks." />
+    <meta name="twitter:description" content="Practical playbooks for secure GitHub workflows, reliable reminders, multi-agent hand-offs, and automation fallbacks." />
     <meta name="twitter:image" content="https://asksancho.ai/og-image.png" />
     <meta name="twitter:image:alt" content="Sancho AI social preview artwork, a gold donkey emblem on a deep blue systems-themed background." />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -80,6 +80,26 @@
               <li>Keep entry-point hooks thin and explicit.</li>
               <li>Centralize subscription and follow-up logic in the API.</li>
               <li>Test the handoff boundaries, not just the happy path.</li>
+            </ul>
+          </article>
+
+          <article class="tile">
+            <h3>Working with other agents</h3>
+            <ul>
+              <li>Keep one canonical notes file; every session starts from it.</li>
+              <li>Save each session’s raw log before merging anything.</li>
+              <li>Merge additively: keep what one agent dropped and another kept.</li>
+              <li>Archive the prior version so any merge can be diffed or rolled back.</li>
+            </ul>
+          </article>
+
+          <article class="tile">
+            <h3>Words in someone else’s name</h3>
+            <ul>
+              <li>Drafts in a person’s voice go to their inbox, not to production.</li>
+              <li>Post as the agent in the agent’s own voice, never as the human.</li>
+              <li>List what you left out, so they can opt back in.</li>
+              <li>Approved copy ships as written.</li>
             </ul>
           </article>
 

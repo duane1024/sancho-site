@@ -98,14 +98,13 @@ body {
   border: 1px solid var(--line);
   border-radius: 12px;
   overflow: hidden;
-  background: #0d1523;
+  background: #f7f1de;
 }
 
 .sancho-art img {
   width: 100%;
+  height: auto;
   display: block;
-  max-height: 300px;
-  object-fit: cover;
 }
 
 .sancho-art figcaption {
